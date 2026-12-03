@@ -1,0 +1,19 @@
+{
+  "pouOffsets": {
+    "MutingSeq": {
+      "kind": "FUNCTION_BLOCK",
+      "startLine": 1,
+      "endLine": 36
+    },
+    "PalletTruck": {
+      "kind": "FUNCTION_BLOCK",
+      "startLine": 38,
+      "endLine": 124
+    },
+    "main": {
+      "kind": "PROGRAM",
+      "startLine": 126,
+      "endLine": 1037
+    }
+  }
+}

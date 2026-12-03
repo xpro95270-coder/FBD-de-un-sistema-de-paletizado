@@ -1,0 +1,1288 @@
+{
+  "name": "PALLET",
+  "protocol": "modbus-tcp",
+  "modbusTcpConfig": {
+    "host": "127.0.0.1",
+    "port": 5020,
+    "timeout": 1000,
+    "slaveId": 1,
+    "ioGroups": [
+      {
+        "id": "762a2760-e544-445f-9ac5-49fa4fd04537",
+        "name": "Start",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "0",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "Start_0",
+            "name": "Start_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX0.0",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "8a32602e-6ed8-4e69-bc4b-61a3c32fe3cc",
+        "name": "Stop",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "1",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "Stop_0",
+            "name": "Stop_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX0.1",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "f71e205f-c0a5-4032-b927-efcc5bd0e4f4",
+        "name": "EStop",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "2",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "EStop_0",
+            "name": "EStop_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX0.2",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "f1ba0ab9-9829-43e3-8d93-736913052dbe",
+        "name": "EStopDock",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "3",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "EStopDock_0",
+            "name": "EStopDock_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX0.3",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "1290d0d2-4253-4cfe-a671-3898db58f57d",
+        "name": "EStopGate",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "4",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "EStopGate_0",
+            "name": "EStopGate_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX0.4",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "d6a1e917-ac94-4b0b-8bbb-4a7b55b0f7ee",
+        "name": "EStopSupply",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "5",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "EStopSupply_0",
+            "name": "EStopSupply_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX0.5",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "39d51cf6-2a85-41b4-8f00-156976862a97",
+        "name": "EStopOutfeed",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "6",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "EStopOutfeed_0",
+            "name": "EStopOutfeed_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX0.6",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "ee018e2f-44cc-4585-8dfc-c7a1cc86bcc9",
+        "name": "Guard",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "7",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "Guard_0",
+            "name": "Guard_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX0.7",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "8374dbbe-ca9e-4cc0-9453-85e58d7b101e",
+        "name": "CaseCurtain",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "8",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "CaseCurtain_0",
+            "name": "CaseCurtain_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX1.0",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "df6a2faf-00b3-4f01-809e-b8d382ea8f69",
+        "name": "FeedCurtain",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "9",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "FeedCurtain_0",
+            "name": "FeedCurtain_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX1.1",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "651ec0f6-5dc4-47a0-97a0-47f1b26b901c",
+        "name": "OutCurtain",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "10",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "OutCurtain_0",
+            "name": "OutCurtain_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX1.2",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "a249130a-a73d-4ea5-9755-21c06c6ae6d9",
+        "name": "CaseMuteA1",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "11",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "CaseMuteA1_0",
+            "name": "CaseMuteA1_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX1.3",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "6b419a06-71f3-402d-a53f-b3b7b9fa29a3",
+        "name": "CaseMuteA2",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "12",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "CaseMuteA2_0",
+            "name": "CaseMuteA2_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX1.4",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "ed2f9bc4-1678-4d90-9c71-4a719907efab",
+        "name": "FeedMuteA1",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "13",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "FeedMuteA1_0",
+            "name": "FeedMuteA1_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX1.5",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "674d1a15-78af-48d0-86c8-5c9e7b74c1aa",
+        "name": "FeedMuteA2",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "14",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "FeedMuteA2_0",
+            "name": "FeedMuteA2_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX1.6",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "a15c2cca-bdc1-48cf-a7fd-f2366a5e3059",
+        "name": "OutMuteA1",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "15",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "OutMuteA1_0",
+            "name": "OutMuteA1_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX1.7",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "45b3c461-ab2e-432a-842b-eef2c908e5e0",
+        "name": "OutMuteA2",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "16",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "OutMuteA2_0",
+            "name": "OutMuteA2_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX2.0",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "ece3182d-cb21-4abe-a440-45f328be7978",
+        "name": "BoxAtEye",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "17",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "BoxAtEye_0",
+            "name": "BoxAtEye_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX2.1",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "18331c4c-8c2b-41e0-9b83-f42d96a8876a",
+        "name": "RowReady",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "18",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "RowReady_0",
+            "name": "RowReady_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX2.2",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "47cbfdbc-cc14-49e9-9caf-7a21914d8cfd",
+        "name": "LayerReady",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "19",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "LayerReady_0",
+            "name": "LayerReady_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX2.3",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "811e4bfb-b0e4-4021-8074-e57eb4de37f7",
+        "name": "ArmIdle",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "20",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "ArmIdle_0",
+            "name": "ArmIdle_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX2.4",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "9c7007db-37bd-4929-9c1d-dfb80e3a8cae",
+        "name": "TurnDone",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "21",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "TurnDone_0",
+            "name": "TurnDone_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX2.5",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "6d19da78-897b-4356-9076-85e2847c8969",
+        "name": "TurnEye",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "22",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "TurnEye_0",
+            "name": "TurnEye_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX2.6",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "7e3d75eb-e615-489f-87dd-fe7e2752574f",
+        "name": "LoadOut",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "23",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "LoadOut_0",
+            "name": "LoadOut_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX2.7",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "48795a20-a185-4823-80fb-23530f8e445a",
+        "name": "LaneFull",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "24",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "LaneFull_0",
+            "name": "LaneFull_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX3.0",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "cf8a30a6-3890-42e8-9f27-6edc4e53d8ca",
+        "name": "RackIdle",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "25",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "RackIdle_0",
+            "name": "RackIdle_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX3.1",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "8ca2c0b2-0b26-4538-b3a4-85012122a6c2",
+        "name": "SupplyIdle",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "26",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "SupplyIdle_0",
+            "name": "SupplyIdle_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX3.2",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "85e85d84-7b28-4a8c-aa22-377f0f31455d",
+        "name": "PalletIn",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "27",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "PalletIn_0",
+            "name": "PalletIn_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX3.3",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "e8fc882c-9959-4282-8fcf-fcb632221a5c",
+        "name": "DispBusy",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "28",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "DispBusy_0",
+            "name": "DispBusy_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX3.4",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "51c48b0f-34a3-4b3f-a2c1-2eebdeaa1e99",
+        "name": "PalletReady",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "29",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "PalletReady_0",
+            "name": "PalletReady_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX3.5",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "d8024e2f-2343-46da-a107-7d340c70eebe",
+        "name": "WrapInPos",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "30",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "WrapInPos_0",
+            "name": "WrapInPos_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX3.6",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "1aa4f4a1-c73d-43a2-b833-e0c7c4dac440",
+        "name": "WrapDone",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "31",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "WrapDone_0",
+            "name": "WrapDone_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX3.7",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "92bd1926-bdc5-49a6-940e-a5b885ec4826",
+        "name": "FlexFull",
+        "functionCode": "2",
+        "cycleTime": 100,
+        "offset": "32",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "FlexFull_0",
+            "name": "FlexFull_0",
+            "type": "Digital Input (Discrete Input)",
+            "iecLocation": "%IX4.0",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "06cbbe6a-0956-4d91-9b0f-cbbf443ae609",
+        "name": "SpawnRun",
+        "functionCode": "15",
+        "cycleTime": 100,
+        "offset": "0",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "SpawnRun_0",
+            "name": "SpawnRun_0",
+            "type": "Digital Output (Multiple Coils)",
+            "iecLocation": "%QX0.0",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "a4c6e687-7a52-4f6e-bb65-90901b142d29",
+        "name": "LoadFlex",
+        "functionCode": "15",
+        "cycleTime": 100,
+        "offset": "1",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "LoadFlex_0",
+            "name": "LoadFlex_0",
+            "type": "Digital Output (Multiple Coils)",
+            "iecLocation": "%QX0.1",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "3cfdadd5-bfd7-4ce8-9422-303aae1e6d8d",
+        "name": "FlexRun",
+        "functionCode": "15",
+        "cycleTime": 100,
+        "offset": "2",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "FlexRun_0",
+            "name": "FlexRun_0",
+            "type": "Digital Output (Multiple Coils)",
+            "iecLocation": "%QX0.2",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "f568cc1f-9b70-4ca5-ac6c-7d700f174dda",
+        "name": "Turn",
+        "functionCode": "15",
+        "cycleTime": 100,
+        "offset": "3",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "Turn_0",
+            "name": "Turn_0",
+            "type": "Digital Output (Multiple Coils)",
+            "iecLocation": "%QX0.3",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "a62b56a0-389c-41ee-a4b0-a2da358d7f01",
+        "name": "Shift",
+        "functionCode": "15",
+        "cycleTime": 100,
+        "offset": "4",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "Shift_0",
+            "name": "Shift_0",
+            "type": "Digital Output (Multiple Coils)",
+            "iecLocation": "%QX0.4",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "a9dc14fe-157b-40e9-9210-3496d84fa7e3",
+        "name": "ArmExec",
+        "functionCode": "15",
+        "cycleTime": 100,
+        "offset": "5",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "ArmExec_0",
+            "name": "ArmExec_0",
+            "type": "Digital Output (Multiple Coils)",
+            "iecLocation": "%QX0.5",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "16264787-636b-44ab-9adf-210f684ab149",
+        "name": "ArmEnable",
+        "functionCode": "15",
+        "cycleTime": 100,
+        "offset": "6",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "ArmEnable_0",
+            "name": "ArmEnable_0",
+            "type": "Digital Output (Multiple Coils)",
+            "iecLocation": "%QX0.6",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "979813e0-f2dd-4f78-a42a-4dc9bf040336",
+        "name": "RackExec",
+        "functionCode": "15",
+        "cycleTime": 100,
+        "offset": "7",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "RackExec_0",
+            "name": "RackExec_0",
+            "type": "Digital Output (Multiple Coils)",
+            "iecLocation": "%QX0.7",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "31a62322-1b9d-4816-bb3f-517315b8446d",
+        "name": "RackFork",
+        "functionCode": "15",
+        "cycleTime": 100,
+        "offset": "8",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "RackFork_0",
+            "name": "RackFork_0",
+            "type": "Digital Output (Multiple Coils)",
+            "iecLocation": "%QX1.0",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "a34c0264-a6e4-4e29-8920-598735f9f37e",
+        "name": "SupplyExec",
+        "functionCode": "15",
+        "cycleTime": 100,
+        "offset": "9",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "SupplyExec_0",
+            "name": "SupplyExec_0",
+            "type": "Digital Output (Multiple Coils)",
+            "iecLocation": "%QX1.1",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "60f395fa-0190-4ea8-8b7c-ee8272a04f1d",
+        "name": "SupplyFork",
+        "functionCode": "15",
+        "cycleTime": 100,
+        "offset": "10",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "SupplyFork_0",
+            "name": "SupplyFork_0",
+            "type": "Digital Output (Multiple Coils)",
+            "iecLocation": "%QX1.2",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "f12a4afb-6ba8-4f9d-beb9-a77abfeb2c16",
+        "name": "PalletDispense",
+        "functionCode": "15",
+        "cycleTime": 100,
+        "offset": "11",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "PalletDispense_0",
+            "name": "PalletDispense_0",
+            "type": "Digital Output (Multiple Coils)",
+            "iecLocation": "%QX1.3",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "93759cfa-5419-470d-b57d-1e5deee3d4a7",
+        "name": "PalletLift",
+        "functionCode": "15",
+        "cycleTime": 100,
+        "offset": "12",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "PalletLift_0",
+            "name": "PalletLift_0",
+            "type": "Digital Output (Multiple Coils)",
+            "iecLocation": "%QX1.4",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "c427fbb1-afc3-4bdb-a505-8a75b014ad27",
+        "name": "WrapStart",
+        "functionCode": "15",
+        "cycleTime": 100,
+        "offset": "13",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "WrapStart_0",
+            "name": "WrapStart_0",
+            "type": "Digital Output (Multiple Coils)",
+            "iecLocation": "%QX1.5",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "1eed3448-5493-47f2-8e75-b94e81e58ee3",
+        "name": "CycleEnable",
+        "functionCode": "15",
+        "cycleTime": 100,
+        "offset": "14",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "CycleEnable_0",
+            "name": "CycleEnable_0",
+            "type": "Digital Output (Multiple Coils)",
+            "iecLocation": "%QX1.6",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "c23c7420-c42d-439b-9211-4aca9a919925",
+        "name": "CaseMuted",
+        "functionCode": "15",
+        "cycleTime": 100,
+        "offset": "15",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "CaseMuted_0",
+            "name": "CaseMuted_0",
+            "type": "Digital Output (Multiple Coils)",
+            "iecLocation": "%QX1.7",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "a7f43876-9de4-4f53-a803-9d5d3c9cee59",
+        "name": "FeedMuted",
+        "functionCode": "15",
+        "cycleTime": 100,
+        "offset": "16",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "FeedMuted_0",
+            "name": "FeedMuted_0",
+            "type": "Digital Output (Multiple Coils)",
+            "iecLocation": "%QX2.0",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "f38b78da-0620-4e63-9036-da157b0ee01b",
+        "name": "OutMuted",
+        "functionCode": "15",
+        "cycleTime": 100,
+        "offset": "17",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "OutMuted_0",
+            "name": "OutMuted_0",
+            "type": "Digital Output (Multiple Coils)",
+            "iecLocation": "%QX2.1",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "2fed36a8-8050-480c-b9a2-43e349281bcd",
+        "name": "StartLamp",
+        "functionCode": "15",
+        "cycleTime": 100,
+        "offset": "18",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "StartLamp_0",
+            "name": "StartLamp_0",
+            "type": "Digital Output (Multiple Coils)",
+            "iecLocation": "%QX2.2",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "02748f9f-efeb-4857-9746-5dacb40053af",
+        "name": "ArmCmd",
+        "functionCode": "6",
+        "cycleTime": 100,
+        "offset": "0",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "ArmCmd_0",
+            "name": "ArmCmd_0",
+            "type": "Analog Output (Single Register)",
+            "iecLocation": "%QW0",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "3c28c39b-ead2-48fe-ae1a-5439f74ed5a4",
+        "name": "RackCmd",
+        "functionCode": "6",
+        "cycleTime": 100,
+        "offset": "1",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "RackCmd_0",
+            "name": "RackCmd_0",
+            "type": "Analog Output (Single Register)",
+            "iecLocation": "%QW1",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "ce2df70f-edd6-4c1f-8a17-334309030c74",
+        "name": "SupplyCmd",
+        "functionCode": "6",
+        "cycleTime": 100,
+        "offset": "2",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "SupplyCmd_0",
+            "name": "SupplyCmd_0",
+            "type": "Analog Output (Single Register)",
+            "iecLocation": "%QW2",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "33ac6b2f-9509-44cd-b61b-2216d560863c",
+        "name": "Tower",
+        "functionCode": "6",
+        "cycleTime": 100,
+        "offset": "3",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "Tower_0",
+            "name": "Tower_0",
+            "type": "Analog Output (Single Register)",
+            "iecLocation": "%QW3",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "f2bd15b9-4568-47ef-a6f2-060b4e2d7c8f",
+        "name": "Infeed",
+        "functionCode": "16",
+        "cycleTime": 100,
+        "offset": "100",
+        "length": 2,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "Infeed_0",
+            "name": "Infeed_0",
+            "type": "Analog Output (Multiple Registers)",
+            "iecLocation": "%QW4",
+            "alias": ""
+          },
+          {
+            "id": "Infeed_1",
+            "name": "Infeed_1",
+            "type": "Analog Output (Multiple Registers)",
+            "iecLocation": "%QW5",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "3a245807-328d-4f58-be9a-4fcdfa534f1f",
+        "name": "RowForm",
+        "functionCode": "16",
+        "cycleTime": 100,
+        "offset": "102",
+        "length": 2,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "RowForm_0",
+            "name": "RowForm_0",
+            "type": "Analog Output (Multiple Registers)",
+            "iecLocation": "%QW6",
+            "alias": ""
+          },
+          {
+            "id": "RowForm_1",
+            "name": "RowForm_1",
+            "type": "Analog Output (Multiple Registers)",
+            "iecLocation": "%QW7",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "c5a4e602-f71d-4de0-a01d-6f5b572814e5",
+        "name": "ShiftSpeed",
+        "functionCode": "16",
+        "cycleTime": 100,
+        "offset": "104",
+        "length": 2,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "ShiftSpeed_0",
+            "name": "ShiftSpeed_0",
+            "type": "Analog Output (Multiple Registers)",
+            "iecLocation": "%QW8",
+            "alias": ""
+          },
+          {
+            "id": "ShiftSpeed_1",
+            "name": "ShiftSpeed_1",
+            "type": "Analog Output (Multiple Registers)",
+            "iecLocation": "%QW9",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "628d937b-090e-4402-a7cd-f44e81d54f7c",
+        "name": "PalletOut",
+        "functionCode": "16",
+        "cycleTime": 100,
+        "offset": "106",
+        "length": 2,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "PalletOut_0",
+            "name": "PalletOut_0",
+            "type": "Analog Output (Multiple Registers)",
+            "iecLocation": "%QW10",
+            "alias": ""
+          },
+          {
+            "id": "PalletOut_1",
+            "name": "PalletOut_1",
+            "type": "Analog Output (Multiple Registers)",
+            "iecLocation": "%QW11",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "29d5a4e8-6f6d-42b6-8790-31afc57acef7",
+        "name": "DeckRun",
+        "functionCode": "16",
+        "cycleTime": 100,
+        "offset": "108",
+        "length": 2,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "DeckRun_0",
+            "name": "DeckRun_0",
+            "type": "Analog Output (Multiple Registers)",
+            "iecLocation": "%QW12",
+            "alias": ""
+          },
+          {
+            "id": "DeckRun_1",
+            "name": "DeckRun_1",
+            "type": "Analog Output (Multiple Registers)",
+            "iecLocation": "%QW13",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "ac541b12-1787-452f-b1a3-88d273dd570b",
+        "name": "TurnRun",
+        "functionCode": "16",
+        "cycleTime": 100,
+        "offset": "110",
+        "length": 2,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "TurnRun_0",
+            "name": "TurnRun_0",
+            "type": "Analog Output (Multiple Registers)",
+            "iecLocation": "%QW14",
+            "alias": ""
+          },
+          {
+            "id": "TurnRun_1",
+            "name": "TurnRun_1",
+            "type": "Analog Output (Multiple Registers)",
+            "iecLocation": "%QW15",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "df4dabfb-6184-4576-a1d9-837fe794b052",
+        "name": "TurnCmd",
+        "functionCode": "16",
+        "cycleTime": 100,
+        "offset": "112",
+        "length": 2,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "TurnCmd_0",
+            "name": "TurnCmd_0",
+            "type": "Analog Output (Multiple Registers)",
+            "iecLocation": "%QW16",
+            "alias": ""
+          },
+          {
+            "id": "TurnCmd_1",
+            "name": "TurnCmd_1",
+            "type": "Analog Output (Multiple Registers)",
+            "iecLocation": "%QW17",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "919a9002-4346-4c24-8928-31f830c38528",
+        "name": "Lane",
+        "functionCode": "16",
+        "cycleTime": 100,
+        "offset": "114",
+        "length": 2,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "Lane_0",
+            "name": "Lane_0",
+            "type": "Analog Output (Multiple Registers)",
+            "iecLocation": "%QW18",
+            "alias": ""
+          },
+          {
+            "id": "Lane_1",
+            "name": "Lane_1",
+            "type": "Analog Output (Multiple Registers)",
+            "iecLocation": "%QW19",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "95d4ed2b-67f6-4628-a16c-2bfd17a3c0b7",
+        "name": "PalletInfeed",
+        "functionCode": "16",
+        "cycleTime": 100,
+        "offset": "116",
+        "length": 2,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "PalletInfeed_0",
+            "name": "PalletInfeed_0",
+            "type": "Analog Output (Multiple Registers)",
+            "iecLocation": "%QW20",
+            "alias": ""
+          },
+          {
+            "id": "PalletInfeed_1",
+            "name": "PalletInfeed_1",
+            "type": "Analog Output (Multiple Registers)",
+            "iecLocation": "%QW21",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "4fbb9201-a2e9-41df-a153-7ae2ce0917be",
+        "name": "PalletXfer",
+        "functionCode": "16",
+        "cycleTime": 100,
+        "offset": "118",
+        "length": 2,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "PalletXfer_0",
+            "name": "PalletXfer_0",
+            "type": "Analog Output (Multiple Registers)",
+            "iecLocation": "%QW22",
+            "alias": ""
+          },
+          {
+            "id": "PalletXfer_1",
+            "name": "PalletXfer_1",
+            "type": "Analog Output (Multiple Registers)",
+            "iecLocation": "%QW23",
+            "alias": ""
+          }
+        ]
+      },
+      {
+        "id": "d89cf0cc-c493-493e-9708-7d3c46aa9312",
+        "name": "MagLevel",
+        "functionCode": "3",
+        "cycleTime": 100,
+        "offset": "0",
+        "length": 1,
+        "errorHandling": "keep-last-value",
+        "ioPoints": [
+          {
+            "id": "MagLevel_0",
+            "name": "MagLevel_0",
+            "type": "Analog Input (Holding Register)",
+            "iecLocation": "%IW0",
+            "alias": ""
+          }
+        ]
+      }
+    ]
+  }
+}
